@@ -8,7 +8,7 @@ This Charter is work in progress. To submit feedback, please use the Issue track
 
 ## Goals
 
-The goal of this Community Group is to help identify, in a machine-readable way, the accessible qualities of resources, enabling users to discover content that best suits their reading requirements (e.g., through search filtering and exposing of information in resource descriptions).
+The goal of this Community Group is to help identify, in a machine-readable way, the accessible qualities of resources, enabling users to discover content that best suits their requirements (e.g., through search filtering and exposing of information in resource descriptions).
 
 ## Scope of Work
 
