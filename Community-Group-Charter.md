@@ -1,4 +1,4 @@
-# [DRAFT] Accessibility Discoverability Vocabulary for Schema.org Community Group Charter
+# Accessibility Discoverability Vocabulary for Schema.org Community Group Charter
 
 This Charter is work in progress. To submit feedback, please use the Issue tracker.
 
