@@ -18,10 +18,14 @@ Depending on your browser settings, the exported HTML may download automatically
 ## Commit the New Version
 
 1. Locate the exported HTML file from the previous step on your file system.
-2. Rename the file to "index.html"
-3. Copy the file and paste it into the /latest directory in your local copy of the a11y-discov-vocab repository.
-4. Using your git client, commit the file back to the repository - include a commit message that explains the change
+2. Copy the file to the /latest directory in your local copy of the a11y-discov-vocab repository.
+3. Delete the index.html file in the /latest directory.
+4. Make a copy of the exported file and rename it index.html
+5. Update the respec metadata in editor's draft (the index.html file in the repository root) so the previousPublishDate field matches the new release date (this change is used for the next publishing of the vocabulary).
+6. Using your git client, commit the files back to the repository - include a commit message that explains the change.
 
 You can now check that the new version is live by going to the URL: https://w3c.github.io/a11y-discov-vocab/latest
 
 Note that changes to the document may not always be reflected immediately. It may also take a hard refresh (ctrl+F5 on Windows or Cmd+Shift+R on Mac) to view the updated file.
+
+If you discover an issue that needs correcting after publication, note that the change of the last publication date in step #5 will need to be overridden before publishing again, otherwise the previous version link will go to the current release. To avoid having to flip the date in the repository, it can be overridden in the URL using a previousPublishDate parameter. For example: https://w3c.github.io/a11y-discov-vocab/?specStatus=CG-FINAL&previousPublishDate=2022-01-26
