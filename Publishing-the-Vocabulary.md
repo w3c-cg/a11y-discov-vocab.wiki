@@ -24,15 +24,18 @@ Depending on your browser settings, the exported HTML may download automatically
 
 ## Commit the New Version
 
-1. Locate the exported HTML file from the previous step on your file system.
-2. Copy the file to the /latest directory in your local copy of the a11y-discov-vocab repository.
-3. Delete the index.html file in the /latest directory.
-4. Make a copy of the exported file and rename it index.html
-5. Update the respec metadata in editor's draft (the index.html file in the repository root) so the previousPublishDate field matches the new release date (this change is used for the next publishing of the vocabulary).
-6. Using your git client, commit the files back to the repository - include a commit message that explains the change.
+1. Create a fork of the [cg-reports repository](https://github.com/w3c/cg-reports) if you do not already have one. If you have a fork already, open a pull request to merge any recent updates from the source repository.
+2. Create a new branch in your fork. (The name does not matter but a useful convention is vocabulary-yyyymmdd)
+3. Pull the latest updates from the branch to your local machine and switch to the branch created in the previous step.
+4. Create a new directory under /a11y-discov-vocab in your cg-reports fork. Give it the name /CG-FINAL-vocabulary-yyyymmdd 
+5. Locate the exported HTML file on your file system.
+6. Copy the file to the directory in step 5 and rename it index.html
+7. Using your git client, commit the file back to the repository.
+8. Go to the [cg-reports repository](https://github.com/w3c/cg-reports) and open a new pull request from your fork (github should recognize you've made a commit to your fork and offer a link to open the PR for you).
 
-You can now check that the new version is live by going to the URL: https://w3c.github.io/a11y-discov-vocab/latest
+Once the pull request is merged, the new vocabulary will be live. The last step is to update the /latest/index.html file in a11y-discov-vocab repository. Update the URL in the header script to match the date of the new release and commit the change (no need to open a pull request). This will ensure that anyone following the latest link gets to updated version.
 
-Note that changes to the document may not always be reflected immediately. It may also take a hard refresh (ctrl+F5 on Windows or Cmd+Shift+R on Mac) to view the updated file.
+NOTE:
+To publish the crosswalk, follow the same steps as above but make sure that URLs and file names refer to the crosswalk and not the vocabulary.
 
-If you discover an issue that needs correcting after publication, note that the change of the last publication date in step #5 will need to be overridden before publishing again, otherwise the previous version link will go to the current release. To avoid having to flip the date in the repository, it can be overridden in the URL using a previousPublishDate parameter. For example: https://w3c.github.io/a11y-discov-vocab/?specStatus=CG-FINAL&previousPublishDate=2022-01-26
+You can also publish both documents in the same pull request to cg-reports; you do not have to create separate pull requests for each. Just commit the files to the same branch and then open a pull request.
